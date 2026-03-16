@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemi HR - Menaxhimi i Akseseve (DCL)</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <div class="dashboard">
+        <h2>KRIJO PERDORUES TE RI</h2>
+        
+        <div class="form-group">
+            <label for="username">Username i Përdoruesit</label>
+            <input type="text" id="username" placeholder="psh. PraktikantiHR" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Fjalëkalimi</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+        </div>
+
+        <div class="form-group">
+            <label for="roli">Niveli i Aksesit (DCL)</label>
+            <select id="roli">
+                <option value="intern">Praktikant (Vetëm Shikim & Shtim)</option>
+                <option value="admin">Administrator (Akses i Plotë)</option>
+            </select>
+        </div>
+
+        <button onclick="krijoUser()">Gjenero Aksesin</button>
+
+        <div class="console-output" id="output">
+            > Duke u lidhur me serverin...
+        </div>
+    </div>
+
+    <script src="function.js"></script>
+</body>
+</html>
